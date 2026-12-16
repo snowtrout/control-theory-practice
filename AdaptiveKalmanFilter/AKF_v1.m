@@ -55,12 +55,12 @@ c = plot(t, corruptData(1,:),'b');
 legend('KF Signal','True Signal','Signal with Noise')
 hold off;
 
-figure(3)
-hold on;
-a = plot(t,trueDiff)
-b = plot(t, xHat(2,:),'k');
-legend('True Deriv','KF Signal Deriv')
-hold off;
+% figure(3)
+% hold on;
+% a = plot(t,trueDiff)
+% b = plot(t, xHat(2,:),'k');
+% legend('True Deriv','KF Signal Deriv')
+% hold off;
 
 %% Adaptive constant velocity KF (AKF)
 % Initialize AKF
@@ -110,12 +110,12 @@ c = plot(t, corruptData(1,:),'b');
 legend('AKF Signal','True Signal','Signal with Noise')
 hold off;
 
-figure(5)
-hold on;
-a = plot(t,trueDiff)
-b = plot(t, xHatAdaptive(2,:),'k');
-legend('True Deriv','AKF Signal Deriv')
-hold off;
+% figure(5)
+% hold on;
+% a = plot(t,trueDiff)
+% b = plot(t, xHatAdaptive(2,:),'k');
+% legend('True Deriv','AKF Signal Deriv')
+% hold off;
 
 % Visualize Q
 figure(6)
